@@ -1,0 +1,7 @@
+#!/sfs/weka/scratch/mjv3cp/Git_Lab2/csvkit/examples/realdata/.venv39/bin/python
+import sys
+from csvkit.utilities.csvpy import launch_new_instance
+if __name__ == '__main__':
+    if sys.argv[0].endswith('.exe'):
+        sys.argv[0] = sys.argv[0][:-4]
+    sys.exit(launch_new_instance())
